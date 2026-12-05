@@ -119,22 +119,14 @@
     "question": "Bir stratejinin insanların günlük kararlarında ve davranışlarında karşılık bulmasını nasıl sağlarız?",
     "photo": {
       "base": "assets/ceren-eryilmaz",
-      "widths": [
-        480,
-        760,
-        960
-      ],
+      "widths": [480, 760, 960],
       "width": 960,
       "height": 1200,
       "alt": "Ceren Eryılmaz, lacivert takım elbiseyle, elinde dizüstü bilgisayarla gülümsüyor"
     },
     "aboutPhoto": {
       "base": "assets/ceren-hakkinda",
-      "widths": [
-        480,
-        760,
-        960
-      ],
+      "widths": [480, 760, 960],
       "width": 960,
       "height": 1200,
       "alt": "Ceren Eryılmaz, lacivert takım elbiseyle, elinde açık dizüstü bilgisayarla gülümsüyor"
@@ -189,144 +181,35 @@
     }
   ],
   "certificates": [
-    {
-      "name": "MCMP™",
-      "detail": "Master Certified Change Management Professional",
-      "verified": true
-    },
-    {
-      "name": "CCMP®",
-      "detail": "Certified Change Management Professional, Association of Change Management Professionals (ACMP)",
-      "verified": true
-    },
-    {
-      "name": "Prosci® Certified Change Practitioner",
-      "detail": "Prosci",
-      "verified": true
-    },
-    {
-      "name": "Product Owner — RPO",
-      "detail": "Scrum Inc.",
-      "verified": true
-    },
-    {
-      "name": "Scrum Master — RSM",
-      "detail": "Scrum Inc.",
-      "verified": true
-    },
-    {
-      "name": "TIFF Provider",
-      "detail": "Temple Index of Functional Fluency uygulayıcılığı, Functional Fluency",
-      "verified": true
-    },
-    {
-      "name": "Profesyonel Koçluk",
-      "detail": null,
-      "verified": true
-    },
-    {
-      "name": "Çevik Koçluk (Agile Coaching)",
-      "detail": null,
-      "verified": true
-    }
+    { "name": "MCMP™", "detail": "Master Certified Change Management Professional", "verified": true },
+    { "name": "CCMP®", "detail": "Certified Change Management Professional, Association of Change Management Professionals (ACMP)", "verified": true },
+    { "name": "Prosci® Certified Change Practitioner", "detail": "Prosci", "verified": true },
+    { "name": "Product Owner — RPO", "detail": "Scrum Inc.", "verified": true },
+    { "name": "Scrum Master — RSM", "detail": "Scrum Inc.", "verified": true },
+    { "name": "TIFF Provider", "detail": "Temple Index of Functional Fluency uygulayıcılığı, Functional Fluency", "verified": true },
+    { "name": "Profesyonel Koçluk", "detail": null, "verified": true },
+    { "name": "Çevik Koçluk (Agile Coaching)", "detail": null, "verified": true }
   ],
   "education": {
     "academic": [
-      {
-        "name": "Psikoloji yüksek lisansı",
-        "meta": null,
-        "verified": true
-      },
-      {
-        "name": "MBA",
-        "meta": null,
-        "verified": true
-      },
-      {
-        "name": "Dinamik Psikoterapi programı",
-        "meta": "Devam eden eğitim",
-        "verified": true
-      }
+      { "name": "Psikoloji yüksek lisansı", "meta": null, "verified": true },
+      { "name": "MBA", "meta": null, "verified": true },
+      { "name": "Dinamik Psikoterapi programı", "meta": "Devam eden eğitim", "verified": true }
     ],
     "programs": [
-      {
-        "org": "Kanban University",
-        "name": "Kanban System Design",
-        "featured": true,
-        "verified": true
-      },
-      {
-        "org": "Adler Central Europe",
-        "name": "Neuroscience for Coaches",
-        "featured": true,
-        "verified": true
-      },
-      {
-        "org": "Functional Fluency Türkiye",
-        "name": "Transactional Analysis (Transaksiyonel Analiz)",
-        "featured": true,
-        "verified": true
-      },
-      {
-        "org": "Harvard Business School",
-        "name": "Leadership Principles",
-        "featured": true,
-        "verified": true
-      },
-      {
-        "org": "MIT Sloan Executive Education",
-        "name": "Leading Organizations & Change",
-        "featured": true,
-        "verified": true
-      },
-      {
-        "org": "UC Berkeley",
-        "name": "Empathy and Emotional Intelligence at Work",
-        "featured": false,
-        "verified": true
-      },
-      {
-        "org": "Academy of Coaching",
-        "name": "Coaching Foundations, Coaching Presence, World of Possibilities, Coaching in Business Context",
-        "featured": false,
-        "verified": true
-      },
-      {
-        "org": null,
-        "name": "NLP Practitioner",
-        "featured": false,
-        "verified": true
-      },
-      {
-        "org": null,
-        "name": "Relationship Coaching (İlişki Koçluğu)",
-        "featured": false,
-        "verified": true
-      },
-      {
-        "org": null,
-        "name": "Business Coaching (İş Koçluğu)",
-        "featured": false,
-        "verified": true
-      },
-      {
-        "org": "University of Oxford",
-        "name": "Macroeconomics",
-        "featured": false,
-        "verified": true
-      },
-      {
-        "org": "University of Oxford",
-        "name": "Social Anthropology",
-        "featured": false,
-        "verified": true
-      },
-      {
-        "org": "University of Oxford",
-        "name": "Social Entrepreneurship",
-        "featured": false,
-        "verified": true
-      }
+      { "org": "Kanban University", "name": "Kanban System Design", "featured": true, "verified": true },
+      { "org": "Adler Central Europe", "name": "Neuroscience for Coaches", "featured": true, "verified": true },
+      { "org": "Functional Fluency Türkiye", "name": "Transactional Analysis (Transaksiyonel Analiz)", "featured": true, "verified": true },
+      { "org": "Harvard Business School", "name": "Leadership Principles", "featured": true, "verified": true },
+      { "org": "MIT Sloan Executive Education", "name": "Leading Organizations & Change", "featured": true, "verified": true },
+      { "org": "UC Berkeley", "name": "Empathy and Emotional Intelligence at Work", "featured": false, "verified": true },
+      { "org": "Academy of Coaching", "name": "Coaching Foundations, Coaching Presence, World of Possibilities, Coaching in Business Context", "featured": false, "verified": true },
+      { "org": null, "name": "NLP Practitioner", "featured": false, "verified": true },
+      { "org": null, "name": "Relationship Coaching (İlişki Koçluğu)", "featured": false, "verified": true },
+      { "org": null, "name": "Business Coaching (İş Koçluğu)", "featured": false, "verified": true },
+      { "org": "University of Oxford", "name": "Macroeconomics", "featured": false, "verified": true },
+      { "org": "University of Oxford", "name": "Social Anthropology", "featured": false, "verified": true },
+      { "org": "University of Oxford", "name": "Social Entrepreneurship", "featured": false, "verified": true }
     ]
   },
   "recognition": [
@@ -356,220 +239,46 @@
     }
   ],
   "community": [
-    {
-      "name": "Change Awards",
-      "detail": "Uluslararası jüri üyesi",
-      "date": "2025 ve 2026",
-      "verified": true
-    },
-    {
-      "name": "HBR Advisory Council",
-      "detail": "Danışma topluluğu üyeliği",
-      "date": null,
-      "verified": true
-    },
-    {
-      "name": "ICF Membership",
-      "detail": "Mesleki üyelik",
-      "date": "Nisan 2026",
-      "verified": true
-    },
-    {
-      "name": "ACMP Volunteer",
-      "detail": "ACMP mesleki topluluğuna gönüllü katkı",
-      "date": "Eylül 2026",
-      "verified": true
-    }
+    { "name": "Change Awards", "detail": "Uluslararası jüri üyesi", "date": "2025 ve 2026", "verified": true },
+    { "name": "HBR Advisory Council", "detail": "Danışma topluluğu üyeliği", "date": null, "verified": true },
+    { "name": "ICF Membership", "detail": "Mesleki üyelik", "date": "Nisan 2026", "verified": true },
+    { "name": "ACMP Volunteer", "detail": "ACMP mesleki topluluğuna gönüllü katkı", "date": "Eylül 2026", "verified": true }
   ],
   "talks": [
-    {
-      "event": "Eduplus 23. Yıl / 200. Zirve — HR Summit",
-      "title": "Teknoloji ve Dijitalleşmenin İnsan Kaynaklarına Etkisi",
-      "role": "Konuşmacı (panel)",
-      "start": "2026-11-03",
-      "end": null,
-      "time": "16.10–17.10",
-      "link": null,
-      "verified": true,
-      "image": null
-    },
-    {
-      "event": "Tesislerde Proses Emniyeti Sempozyumu",
-      "title": null,
-      "role": "Konuşmacı / panelist",
-      "start": "2026-05-07",
-      "end": "2026-05-08",
-      "time": null,
-      "link": null,
-      "verified": true,
-      "image": null
-    },
-    {
-      "event": "Eduplus HR Summit",
-      "title": null,
-      "role": "Moderatör",
-      "start": "2026-05-05",
-      "end": "2026-05-08",
-      "time": null,
-      "link": null,
-      "verified": true,
-      "image": null
-    },
-    {
-      "event": "Eduplus HR Network Summit",
-      "title": "Başarı için Ekip Yönetimi ve Organizasyonel Performans",
-      "role": "Forum moderatörü",
-      "start": "2025-06-25",
-      "end": null,
-      "time": null,
-      "link": null,
-      "verified": true,
-      "image": null
-    },
-    {
-      "event": "Eduplus HR Summit",
-      "title": null,
-      "role": "Moderatör",
-      "start": "2025-05",
-      "end": null,
-      "time": null,
-      "link": null,
-      "verified": true,
-      "image": null
-    },
-    {
-      "event": "ACMP Global Connect",
-      "title": "Ford Otosan dönüşüm deneyiminin paylaşılması",
-      "role": null,
-      "start": "2025",
-      "end": null,
-      "time": null,
-      "link": null,
-      "verified": true,
-      "image": null
-    },
-    {
-      "event": "İnsan Kaynakları Zirvesi",
-      "title": null,
-      "role": "Konuşmacı",
-      "start": "2024",
-      "end": null,
-      "time": null,
-      "link": null,
-      "verified": true,
-      "image": null
-    }
+    { "event": "Eduplus 23. Yıl / 200. Zirve — HR Summit", "title": "Teknoloji ve Dijitalleşmenin İnsan Kaynaklarına Etkisi", "role": "Konuşmacı (panel)", "start": "2026-11-03", "end": null, "time": "16.10–17.10", "link": null, "verified": true, "image": null },
+    { "event": "Tesislerde Proses Emniyeti Sempozyumu", "title": null, "role": "Konuşmacı / panelist", "start": "2026-05-07", "end": "2026-05-08", "time": null, "link": null, "verified": true, "image": null },
+    { "event": "Eduplus HR Summit", "title": null, "role": "Moderatör", "start": "2026-05-05", "end": "2026-05-08", "time": null, "link": null, "verified": true, "image": null },
+    { "event": "Eduplus HR Network Summit", "title": "Başarı için Ekip Yönetimi ve Organizasyonel Performans", "role": "Forum moderatörü", "start": "2025-06-25", "end": null, "time": null, "link": null, "verified": true, "image": null },
+    { "event": "Eduplus HR Summit", "title": null, "role": "Moderatör", "start": "2025-05", "end": null, "time": null, "link": null, "verified": true, "image": null },
+    { "event": "ACMP Global Connect", "title": "Ford Otosan dönüşüm deneyiminin paylaşılması", "role": null, "start": "2025", "end": null, "time": null, "link": null, "verified": true, "image": null },
+    { "event": "İnsan Kaynakları Zirvesi", "title": null, "role": "Konuşmacı", "start": "2024", "end": null, "time": null, "link": null, "verified": true, "image": null }
   ],
   "media": [
-    {
-      "name": "Proses Sohbetleri",
-      "kind": "ST Endüstri Radyo, Mehmet Dilaver ile (konuk)",
-      "date": "2025",
-      "text": "Değişim yönetimi, direnç, çalışan katılımı ve büyük ölçekli dönüşümlerin benimsenmesi.",
-      "link": null,
-      "linkLabel": "Bölümü dinle",
-      "verified": true,
-      "type": "Radyo programı",
-      "icon": "mic",
-      "image": null
-    },
-    {
-      "name": "Change Talks: Uncover the Secrets of Change in Public Sector",
-      "kind": "Emin Çobangüç ile (moderatör ve ev sahibi)",
-      "date": "13 Ekim 2024",
-      "text": "Kamu sektöründe değişim yönetimi üzerine yayın.",
-      "link": null,
-      "linkLabel": "Yayını izle",
-      "verified": true,
-      "type": "Video",
-      "icon": "play",
-      "image": null
-    },
-    {
-      "name": "Change Management in 20 Mins",
-      "kind": "Podcast ve YouTube kanalı",
-      "date": null,
-      "text": null,
-      "link": "https://youtube.com/@Yuliya_and_Ceren",
-      "linkLabel": "Kanala git",
-      "verified": true,
-      "type": "Podcast ve video",
-      "icon": "play",
-      "image": null
-    },
-    {
-      "name": "From Strategy to Adoption",
-      "kind": "Bülten (Substack)",
-      "date": null,
-      "text": null,
-      "link": "https://cerenery.substack.com",
-      "linkLabel": "Bültene git",
-      "verified": true,
-      "type": "Bülten",
-      "icon": "mail",
-      "image": null
-    }
+    { "name": "Proses Sohbetleri", "kind": "ST Endüstri Radyo, Mehmet Dilaver ile (konuk)", "date": "2025", "text": "Değişim yönetimi, direnç, çalışan katılımı ve büyük ölçekli dönüşümlerin benimsenmesi.", "link": null, "linkLabel": "Bölümü dinle", "verified": true, "type": "Radyo programı", "icon": "mic", "image": null },
+    { "name": "Change Talks: Uncover the Secrets of Change in Public Sector", "kind": "Emin Çobangüç ile (moderatör ve ev sahibi)", "date": "13 Ekim 2024", "text": "Kamu sektöründe değişim yönetimi üzerine yayın.", "link": null, "linkLabel": "Yayını izle", "verified": true, "type": "Video", "icon": "play", "image": null },
+    { "name": "Change Management in 20 Mins", "kind": "Podcast ve YouTube kanalı", "date": null, "text": null, "link": "https://youtube.com/@Yuliya_and_Ceren", "linkLabel": "Kanala git", "verified": true, "type": "Podcast ve video", "icon": "play", "image": null },
+    { "name": "From Strategy to Adoption", "kind": "Bülten (Substack)", "date": null, "text": null, "link": "https://cerenery.substack.com", "linkLabel": "Bültene git", "verified": true, "type": "Bülten", "icon": "mail", "image": null }
   ],
   "links": {
-    "linkedin": {
-      "url": "https://linkedin.com/in/ceren-eryilmaz",
-      "verified": true
-    },
-    "substack": {
-      "url": "https://cerenery.substack.com",
-      "verified": true
-    },
-    "youtube": {
-      "url": "https://youtube.com/@Yuliya_and_Ceren",
-      "verified": true
-    },
-    "email": {
-      "value": null,
-      "verified": false
-    }
+    "linkedin": { "url": "https://linkedin.com/in/ceren-eryilmaz", "verified": true },
+    "substack": { "url": "https://cerenery.substack.com", "verified": true },
+    "youtube": { "url": "https://youtube.com/@Yuliya_and_Ceren", "verified": true },
+    "email": { "value": null, "verified": false }
   },
   "cases": [],
   "testimonials": [],
   "expertise": [
-    {
-      "title": "Organizasyonel ve dijital dönüşüm",
-      "text": "Dönüşüm çalışmalarında değişimin insan ve organizasyon boyutuna liderlik.",
-      "verified": true
-    },
-    {
-      "title": "Değişime hazırlık ve benimseme",
-      "text": "Değişime hazırlık, paydaş katılımı, iletişim ve benimseme çalışmaları.",
-      "verified": true
-    },
-    {
-      "title": "Liderlik ve kültür",
-      "text": "Organizasyonel dönüşüm, kültür, liderlik ve teknoloji odaklı değişim çalışmaları.",
-      "verified": true
-    },
-    {
-      "title": "Liderlere ve ekiplere destek",
-      "text": "Liderlerin yön vermesine, ekiplerin belirsizlik içinde ilerlemesine ve yeni çalışma biçimlerinin benimsenmesine odaklanır.",
-      "verified": true
-    },
-    {
-      "title": "Yapay zekâ ve dijitalleşme",
-      "text": "Dijitalleşme ve yapay zekânın kurumlara etkisini iş, insan ve organizasyon boyutlarıyla ele alır.",
-      "verified": true
-    },
-    {
-      "title": "Dönüşümün psikolojisi",
-      "text": "Psikoloji alanındaki yüksek lisansını ve MBA eğitimini profesyonel koçluk yaklaşımıyla birleştirir.",
-      "verified": true
-    }
+    { "title": "Organizasyonel ve dijital dönüşüm", "text": "Dönüşüm çalışmalarında değişimin insan ve organizasyon boyutuna liderlik.", "verified": true },
+    { "title": "Değişime hazırlık ve benimseme", "text": "Değişime hazırlık, paydaş katılımı, iletişim ve benimseme çalışmaları.", "verified": true },
+    { "title": "Liderlik ve kültür", "text": "Organizasyonel dönüşüm, kültür, liderlik ve teknoloji odaklı değişim çalışmaları.", "verified": true },
+    { "title": "Liderlere ve ekiplere destek", "text": "Liderlerin yön vermesine, ekiplerin belirsizlik içinde ilerlemesine ve yeni çalışma biçimlerinin benimsenmesine odaklanır.", "verified": true },
+    { "title": "Yapay zekâ ve dijitalleşme", "text": "Dijitalleşme ve yapay zekânın kurumlara etkisini iş, insan ve organizasyon boyutlarıyla ele alır.", "verified": true },
+    { "title": "Dönüşümün psikolojisi", "text": "Psikoloji alanındaki yüksek lisansını ve MBA eğitimini profesyonel koçluk yaklaşımıyla birleştirir.", "verified": true }
   ],
   "gallery": [
     {
       "base": "assets/ceren-galeri-genis",
-      "widths": [
-        640,
-        1000,
-        1400
-      ],
+      "widths": [640, 1000, 1400],
       "fallback": 1000,
       "width": 1400,
       "height": 933,
@@ -579,11 +288,7 @@
     },
     {
       "base": "assets/ceren-galeri-dikey",
-      "widths": [
-        480,
-        760,
-        960
-      ],
+      "widths": [480, 760, 960],
       "fallback": 760,
       "width": 960,
       "height": 1200,
@@ -591,5 +296,227 @@
       "alt": "Ceren Eryılmaz'ın açık mavi blazerla yakın plan portresi",
       "verified": true
     }
-  ]
+  ],
+  "en": {
+    "site": {
+      "lang": "en",
+      "locale": "en_US",
+      "title": "Ceren Eryılmaz — Change Management Leader",
+      "pages": {
+        "home": {
+          "path": "/en/",
+          "title": "Ceren Eryılmaz — Change Management Leader",
+          "description": "Transformation and change management leader helping organizations turn strategy into everyday ways of working."
+        },
+        "about": {
+          "path": "/en/about/",
+          "nav": "About",
+          "title": "About — Ceren Eryılmaz",
+          "h1": "About",
+          "description": "Biography, career journey, certifications, education, and community contributions of Ceren Eryılmaz.",
+          "intro": "Career journey, certifications, education, and community contributions."
+        },
+        "experience": {
+          "path": "/en/experience/",
+          "nav": "Experience",
+          "title": "Experience — Ceren Eryılmaz",
+          "h1": "Experience",
+          "description": "Career spanning commercial roles to organizational and digital transformation at Mettler Toledo, Şişecam, and Ford Otosan.",
+          "intro": "From commercial functions to organizational and digital transformation."
+        },
+        "talks": {
+          "path": "/en/talks/",
+          "nav": "Talks",
+          "title": "Talks & Events — Ceren Eryılmaz",
+          "h1": "Talks and events",
+          "description": "Summits, panels, and forums where Ceren Eryılmaz spoke or moderated.",
+          "intro": "Events as speaker and moderator, separated into upcoming and past."
+        },
+        "media": {
+          "path": "/en/media/",
+          "nav": "Media",
+          "title": "Media, Interviews & Videos — Ceren Eryılmaz",
+          "h1": "Media & publications",
+          "description": "Radio, video, and podcast appearances alongside her newsletter, From Strategy to Adoption.",
+          "intro": "Radio and video features, podcast, and newsletter."
+        },
+        "posts": {
+          "path": "/en/posts/",
+          "nav": "Articles",
+          "title": "Articles — Ceren Eryılmaz",
+          "h1": "Articles",
+          "description": "Essays and perspectives on change leadership, culture, and organizational transformation.",
+          "intro": "Essays and perspectives on change leadership and transformation."
+        },
+        "contact": {
+          "path": "/en/contact/",
+          "nav": "Contact",
+          "title": "Contact — Ceren Eryılmaz",
+          "h1": "Contact",
+          "description": "Connect with Ceren Eryılmaz on LinkedIn.",
+          "intro": null
+        }
+      }
+    },
+    "ui": {
+      "skip": "Skip to content",
+      "menu": "Menu",
+      "menuClose": "Close menu",
+      "ctaLabel": "Connect on LinkedIn",
+      "showAll": "Show all",
+      "upcoming": "Upcoming",
+      "past": "Past",
+      "open": "Open",
+      "linkedinLabel": "LinkedIn",
+      "substackLabel": "Newsletter",
+      "youtubeLabel": "YouTube",
+      "academicLabel": "Academic",
+      "programsLabel": "Selected executive & development programs",
+      "recognitionLabel": "Recognition",
+      "communityLabel": "Memberships & volunteering",
+      "navLabel": "Main navigation",
+      "homeLabel": "Home",
+      "breadcrumb": "Breadcrumb",
+      "backHome": "Back to home",
+      "heroSecondary": "About",
+      "aboutMore": "Read more",
+      "selectedExperience": "Selected experience",
+      "allExperience": "All experience",
+      "expertiseTitle": "Areas of expertise",
+      "aboutTitle": "About Ceren",
+      "featuredTalks": "Featured talks",
+      "allTalks": "All talks",
+      "featuredMedia": "Media & publications",
+      "allMedia": "All media",
+      "galleryTitle": "Gallery",
+      "certsTitle": "Certifications",
+      "educationTitle": "Education & development",
+      "recognitionTitle": "Recognition & community",
+      "currentRole": "Current role",
+      "contactHeading": "Reach out on LinkedIn for collaboration, speaking invitations, or exchange.",
+      "contactTitle": "Contact",
+      "exploreTitle": "Explore",
+      "emailLabel": "Email",
+      "elsewhere": "Elsewhere",
+      "linkedinAria": "LinkedIn profile (opens in a new tab)",
+      "programsAll": "Development programs",
+      "readArticle": "Read article",
+      "backToArticles": "← Back to all articles",
+      "noArticles": "No published articles yet."
+    },
+    "identity": {
+      "title": "Change Management Leader",
+      "org": "Ford Otosan",
+      "positioning": "Transformation and change management leader helping organizations turn strategy into everyday ways of working.",
+      "question": "How do we make strategy resonate in people's everyday decisions and behaviors?",
+      "photoAlt": "Ceren Eryılmaz in a navy suit smiling with a laptop",
+      "aboutPhotoAlt": "Ceren Eryılmaz in a navy suit smiling with an open laptop"
+    },
+    "highlights": [
+      { "text": "19+ years of experience", "detail": "From commercial roles to organizational & digital transformation" },
+      { "text": "MCMP™, CCMP® & Prosci®", "detail": "Change management certifications" },
+      { "text": "Change Awards jury member", "detail": "International jury, 2025 & 2026" }
+    ],
+    "bio": [
+      "Ceren Eryılmaz is a transformation and change management leader focused on helping organizations execute strategy and embed change into everyday ways of working. Across more than 19 years spanning commercial functions to organizational and digital transformation, her experience brings a holistic lens to business outcomes and human behavior.",
+      "Throughout her career at Mettler Toledo, Şişecam, and Ford Otosan, she has held roles across marketing, business development, customer relations, and enterprise transformation. International assignment in the US and cross-border collaboration shaped her approach to aligning diverse cultures and business priorities around a shared purpose. As Change Management Leader at Ford Otosan, she contributes to organizational transformation, culture, leadership, and technology-driven change.",
+      "At the core of Ceren's approach is evaluating transformation success through what people understand, own, and do differently day to day. She focuses on enabling leaders, guiding teams through ambiguity, and driving adoption of new ways of working, while addressing digitalization and AI across business, people, and organizational dimensions.",
+      "Combining a Master's in Psychology and an MBA with professional coaching, Ceren holds Prosci®, CCMP™, and MCMP™ certifications. Through talks, writing, and international communities, she shares insight on change leadership, organizational culture, and the psychology of change."
+    ],
+    "experience": [
+      {
+        "role": "Change Management Leader",
+        "org": "Ford Otosan",
+        "period": "July 2023 – present",
+        "summary": "Leads the human and organizational side of organizational and digital transformation. Partners with leaders and cross-functional teams on readiness, stakeholder engagement, communication, and adoption, bringing project and change management together on initiatives such as enterprise learning experience platforms.",
+        "current": true
+      },
+      {
+        "role": "Change Manager",
+        "org": "Şişecam",
+        "period": null,
+        "summary": "Led change management across organizational and digital transformation programs. Worked with leaders and project teams to support adoption of new structures, processes, and technologies, focusing on stakeholder engagement, impact assessment, and organizational readiness."
+      },
+      {
+        "role": "Marketing, Business Development & Customer Relations",
+        "org": "Mettler Toledo",
+        "period": "~10 years",
+        "summary": "Held roles across marketing, business development, sales, and technical service, building a business-minded approach that balances customer needs, operations, and commercial priorities.",
+        "points": [
+          "Relationship Marketing Manager, US (Columbus, Ohio): coordinated customer relations and marketing across seven business units in the US and Canada during an ~18-month international assignment.",
+          "Business Analyst, Blue Ocean SAP Transformation Project: connected business needs, processes, and technology, marking a pivotal step toward enterprise transformation and change management."
+        ]
+      }
+    ],
+    "certificates": [
+      { "name": "MCMP™", "detail": "Master Certified Change Management Professional" },
+      { "name": "CCMP®", "detail": "Certified Change Management Professional, Association of Change Management Professionals (ACMP)" },
+      { "name": "Prosci® Certified Change Practitioner", "detail": "Prosci" },
+      { "name": "Product Owner — RPO", "detail": "Scrum Inc." },
+      { "name": "Scrum Master — RSM", "detail": "Scrum Inc." },
+      { "name": "TIFF Provider", "detail": "Temple Index of Functional Fluency practitioner, Functional Fluency" },
+      { "name": "Professional Coaching", "detail": null },
+      { "name": "Agile Coaching", "detail": null }
+    ],
+    "education": {
+      "academic": [
+        { "name": "Master's in Psychology", "meta": null },
+        { "name": "MBA", "meta": null },
+        { "name": "Dynamic Psychotherapy Program", "meta": "In progress" }
+      ],
+      "programs": [
+        { "org": "Kanban University", "name": "Kanban System Design" },
+        { "org": "Adler Central Europe", "name": "Neuroscience for Coaches" },
+        { "org": "Functional Fluency Türkiye", "name": "Transactional Analysis" },
+        { "org": "Harvard Business School", "name": "Leadership Principles" },
+        { "org": "MIT Sloan Executive Education", "name": "Leading Organizations & Change" },
+        { "org": "UC Berkeley", "name": "Empathy and Emotional Intelligence at Work" },
+        { "org": "Academy of Coaching", "name": "Coaching Foundations, Coaching Presence, World of Possibilities, Coaching in Business Context" },
+        { "org": null, "name": "NLP Practitioner" },
+        { "org": null, "name": "Relationship Coaching" },
+        { "org": null, "name": "Business Coaching" },
+        { "org": "University of Oxford", "name": "Macroeconomics" },
+        { "org": "University of Oxford", "name": "Social Anthropology" },
+        { "org": "University of Oxford", "name": "Social Entrepreneurship" }
+      ]
+    },
+    "recognition": [
+      { "name": "LinkedIn Change Management Top Voice", "date": "2024", "detail": "Recognized as a LinkedIn Top Voice for sharing insights on change management." },
+      { "name": "Favikon — Transformation Architects", "date": "July 22, 2026", "detail": "Ranked #17 on Favikon's Transformation Architects Top 200 list." },
+      { "name": "ACMP Certified Member Stories", "date": "August 27, 2026", "detail": "Experience featured in ACMP's Certified Member Stories series." }
+    ],
+    "community": [
+      { "name": "Change Awards", "detail": "International jury member", "date": "2025 & 2026" },
+      { "name": "HBR Advisory Council", "detail": "Advisory community member", "date": null },
+      { "name": "ICF Membership", "detail": "Professional membership", "date": "April 2026" },
+      { "name": "ACMP Volunteer", "detail": "Volunteer contribution to the ACMP community", "date": "September 2026" }
+    ],
+    "talks": [
+      { "event": "Eduplus 23rd Year / 200th Summit — HR Summit", "title": "Impact of Technology and Digitalization on Human Resources", "role": "Panel speaker" },
+      { "event": "Process Safety Symposium in Facilities", "title": null, "role": "Speaker / panelist" },
+      { "event": "Eduplus HR Summit", "title": null, "role": "Moderator" },
+      { "event": "Eduplus HR Network Summit", "title": "Team Management and Organizational Performance for Success", "role": "Forum moderator" },
+      { "event": "Eduplus HR Summit", "title": null, "role": "Moderator" },
+      { "event": "ACMP Global Connect", "title": "Sharing Ford Otosan's transformation experience", "role": null },
+      { "event": "Human Resources Summit", "title": null, "role": "Speaker" }
+    ],
+    "media": [
+      { "name": "Proses Sohbetleri", "kind": "ST Endüstri Radyo, with Mehmet Dilaver (guest)", "date": "2025", "text": "Change management, resistance, employee engagement, and adoption of large-scale transformations.", "linkLabel": "Listen to episode", "type": "Radio program" },
+      { "name": "Change Talks: Uncover the Secrets of Change in Public Sector", "kind": "With Emin Çobangüç (moderator & host)", "date": "October 13, 2024", "text": "Session on change management in the public sector.", "linkLabel": "Watch session", "type": "Video" },
+      { "name": "Change Management in 20 Mins", "kind": "Podcast & YouTube channel", "date": null, "text": null, "linkLabel": "Go to channel", "type": "Podcast & video" },
+      { "name": "From Strategy to Adoption", "kind": "Substack newsletter", "date": null, "text": null, "linkLabel": "Go to newsletter", "type": "Newsletter" }
+    ],
+    "expertise": [
+      { "title": "Organizational & digital transformation", "text": "Leading the human and organizational dimension of transformation initiatives." },
+      { "title": "Change readiness & adoption", "text": "Change readiness, stakeholder engagement, communication, and adoption." },
+      { "title": "Leadership & culture", "text": "Organizational transformation, culture, leadership, and technology-driven change." },
+      { "title": "Supporting leaders & teams", "text": "Helping leaders guide direction, teams navigate ambiguity, and new ways of working take root." },
+      { "title": "AI & digitalization", "text": "Addressing the impact of digitalization and AI across business, people, and organization." },
+      { "title": "Psychology of change", "text": "Combining a Master's in Psychology and MBA with a professional coaching approach." }
+    ],
+    "gallery": [
+      { "alt": "Ceren Eryılmaz smiling in a light blue blazer against a grey studio backdrop" },
+      { "alt": "Close-up portrait of Ceren Eryılmaz in a light blue blazer" }
+    ]
+  }
 }

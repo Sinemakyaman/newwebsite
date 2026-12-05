@@ -1,0 +1,59 @@
+import {defineField, defineType} from 'sanity'
+
+export const post = defineType({
+  name: 'post',
+  title: 'Yazılar / Blog',
+  type: 'document',
+  fields: [
+    defineField({
+      name: 'titleTr',
+      title: 'Başlık (Türkçe)',
+      type: 'string',
+    }),
+    defineField({
+      name: 'titleEn',
+      title: 'Title (English)',
+      type: 'string',
+    }),
+    defineField({
+      name: 'slug',
+      title: 'URL Bağlantısı (Slug)',
+      type: 'slug',
+      options: {source: 'titleTr'},
+    }),
+    defineField({
+      name: 'publishedAt',
+      title: 'Yayın Tarihi',
+      type: 'datetime',
+    }),
+    defineField({
+      name: 'coverImage',
+      title: 'Kapak Görseli',
+      type: 'image',
+      options: {hotspot: true},
+    }),
+    defineField({
+      name: 'excerptTr',
+      title: 'Özet (Türkçe)',
+      type: 'text',
+    }),
+    defineField({
+      name: 'excerptEn',
+      title: 'Excerpt (English)',
+      type: 'text',
+    }),
+    defineField({
+      name: 'bodyTr',
+      title: 'İçerik (Türkçe)',
+      type: 'array',
+      of: [{type: 'block'}, {type: 'image'}],
+    }),
+    defineField({
+      name: 'bodyEn',
+      title: 'Content (English)',
+      type: 'array',
+      of: [{type: 'block'}, {type: 'image'}],
+    }),
+  ],
+})
+
