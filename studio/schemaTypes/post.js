@@ -27,6 +27,12 @@ export const post = defineType({
       type: 'datetime',
     }),
     defineField({
+      name: 'linkedinUrl',
+      title: 'LinkedIn Makale Bağlantısı',
+      description: 'Dolu girilirse yazı doğrudan bu LinkedIn bağlantısına yönlendirir.',
+      type: 'url',
+    }),
+    defineField({
       name: 'coverImage',
       title: 'Kapak Görseli',
       type: 'image',

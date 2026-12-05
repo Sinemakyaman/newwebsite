@@ -298,17 +298,30 @@ function buildLang(lang) {
   const postBodyBlocks = (post) => (lang === 'en' ? (post.bodyEn?.length ? post.bodyEn : post.bodyTr) : (post.bodyTr?.length ? post.bodyTr : post.bodyEn));
   const postUrl = (slug) => `${PAGES.posts.path}${slug}/`;
 
+ const postLinkedIn = (post) => {
+    const u = post.linkedinUrl && /^https?:\/\//i.test(post.linkedinUrl.trim()) ? post.linkedinUrl.trim() : '';
+    return u;
+  };
+
   function postsListBody() {
     const readLabel = ui.readArticle || (lang === 'en' ? 'Read article' : 'Yazıyı oku');
+    const linkedinLabel = lang === 'en' ? 'Read on LinkedIn' : 'LinkedIn’de oku';
     const emptyLabel = ui.noArticles || (lang === 'en' ? 'No published articles yet.' : 'Henüz yayınlanmış bir yazı bulunmuyor.');
+
     const cards = posts.length
-      ? `<ul class="entries">${posts.map((post) => entry({
-          t: postTitle(post),
-          s: postExcerpt(post),
-          m: post.publishedAt ? post.publishedAt.slice(0, 10) : '',
-          b: textLink(postUrl(post.slug), readLabel),
-        })).join('')}</ul>`
+      ? `<ul class="entries">${posts.map((post) => {
+          const liUrl = postLinkedIn(post);
+          const coverThumb = post.coverUrl
+            ? `<figure class="photo post-thumb"><img src="${esc(post.coverUrl)}" alt="${esc(postTitle(post))}" loading="lazy"></figure>`
+            : '';
+          const actionLink = liUrl
+            ? ext(liUrl, linkedinLabel, postTitle(post))
+            : textLink(postUrl(post.slug), readLabel);
+
+          return `<li class="entry"><div>${coverThumb}<h3>${esc(postTitle(post))}</h3>${p(postExcerpt(post), 'sub')}${actionLink}</div>${post.publishedAt ? `<span class="meta">${esc(post.publishedAt.slice(0, 10))}</span>` : ''}</li>`;
+        }).join('')}</ul>`
       : p(emptyLabel);
+
     return pageHead(PAGES.posts) + `<section class="sec cream" aria-label="${esc(PAGES.posts.h1)}"><div class="wrap">${cards}</div></section>` + cta();
   }
 
@@ -316,6 +329,8 @@ function buildLang(lang) {
     const title = postTitle(post);
     const bodyHtml = blocksToHtml(postBodyBlocks(post), esc);
     const dateStr = post.publishedAt ? post.publishedAt.slice(0, 10) : '';
+    const liUrl = postLinkedIn(post);
+    const liLink = liUrl ? ext(liUrl, lang === 'en' ? 'Open on LinkedIn' : 'LinkedIn’de aç', title) : '';
     const backLabel = ui.backToArticles || (lang === 'en' ? '← Back to all articles' : '← Tüm yazılara dön');
     const cover = post.coverUrl ? `<figure class="photo"><img src="${esc(post.coverUrl)}" alt="${esc(title)}" loading="eager"></figure>` : '';
 
