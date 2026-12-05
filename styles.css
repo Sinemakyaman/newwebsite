@@ -308,3 +308,61 @@ h2.sm { font: 600 1.7rem/1.2 var(--serif); margin: 0 0 12px; }
   .reveal-ready .reveal, .reveal-ready .photo.reveal picture { opacity: 1; transform: none; }
   @view-transition { navigation: none; }
 }
+
+/* ---------- Yazılar / Makale Kartları ---------- */
+.entries .entry:has(.post-thumb) {
+  display: grid;
+  grid-template-columns: 280px 1fr auto;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.entries .entry:has(.post-thumb) > div {
+  display: contents;
+}
+
+.post-thumb {
+  grid-column: 1;
+  width: 280px;
+  aspect-ratio: 16 / 10;
+  margin: 0;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #e6ecf2;
+}
+
+.post-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.entries .entry:has(.post-thumb) > div > h3,
+.entries .entry:has(.post-thumb) > div > .sub,
+.entries .entry:has(.post-thumb) > div > .more,
+.entries .entry:has(.post-thumb) > div > .text-link {
+  grid-column: 2;
+}
+
+.entries .entry:has(.post-thumb) > .meta {
+  grid-column: 3;
+}
+
+@media (max-width: 720px) {
+  .entries .entry:has(.post-thumb) {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+  .post-thumb {
+    width: 100%;
+    max-width: 360px;
+  }
+  .entries .entry:has(.post-thumb) > div > h3,
+  .entries .entry:has(.post-thumb) > div > .sub,
+  .entries .entry:has(.post-thumb) > div > .more,
+  .entries .entry:has(.post-thumb) > div > .text-link,
+  .entries .entry:has(.post-thumb) > .meta {
+    grid-column: 1;
+  }
+}
