@@ -366,3 +366,22 @@ h2.sm { font: 600 1.7rem/1.2 var(--serif); margin: 0 0 12px; }
     grid-column: 1;
   }
 }
+/* ---------- Sertifika Rozetleri ---------- */
+.cert-entry {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.cert-badge {
+  flex: 0 0 64px;
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  display: block;
+  margin-top: 0.15rem;
+}
+
+.cert-verify {
+  margin-top: 0.4rem;
+}

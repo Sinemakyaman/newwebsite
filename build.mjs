@@ -251,8 +251,18 @@ function buildLang(lang) {
         <div class="prose ${rv(1)}">${d.bio.map((x, i) => p(x, i === 0 ? 'lead' : '')).join('')}
           <p class="prose-links">${textLink(PAGES.experience.path, ui.allExperience)}${textLink(PAGES.talks.path, ui.allTalks)}${textLink(PAGES.media.path, ui.allMedia)}${li ? ext(li, ui.linkedinLabel) : ''}</p></div></div></section>` : '';
 
+    const certItem = (x) => {
+      const badgeImg = x.badge && existsSync(`public${x.badge}`)
+        ? `<img class="cert-badge" src="${esc(x.badge)}" alt="${esc(x.name)}" width="64" height="64" loading="lazy" decoding="async">`
+        : '';
+      const verifyLabel = lang === 'en' ? 'Verify' : 'Doğrula';
+      const verifyLink = x.verifyUrl ? `<div class="cert-verify">${ext(x.verifyUrl, verifyLabel, x.name)}</div>` : '';
+      return `<li class="entry cert-entry">${badgeImg}<div><h3>${esc(x.name)}</h3>${p(x.detail, 'sub')}${verifyLink}</div></li>`;
+    };
+
     const certSec = section({ id: 'sertifikalar', tone: 'white', title: ui.certsTitle,
-      body: list(d.certificates.map((x) => entry({ t: x.name, s: x.detail })), 'cols') });
+      body: `<ul class="entries cols">${d.certificates.map(certItem).join('')}</ul>` });
+      
 
     const eduBody = (d.education.academic.length ? group(ui.academicLabel) + list(d.education.academic.map((x) => entry({ t: x.name, m: x.meta, tag: 'h4' }))) : '')
       + (d.education.programs.length ? group(ui.programsLabel) + list(d.education.programs.map((x) => entry({ t: x.name, s: x.org, tag: 'h4' })), 'cols') : '');
