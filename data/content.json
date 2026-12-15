@@ -215,6 +215,12 @@
     { "name": "Profesyonel Koçluk", "detail": null, "verified": true },
     { "name": "Çevik Koçluk (Agile Coaching)", "detail": null, "verified": true }
   ],
+  "education": {
+    "academic": [
+      { "name": "Psikoloji yüksek lisansı", "meta": null, "verified": true },
+      { "name": "MBA", "meta": null, "verified": true },
+      { "name": "Dinamik Psikoterapi programı", "meta": "Devam eden eğitim", "verified": true }
+    ],
     "programs": [
       { "org": "Kanban University", "name": "Kanban System Design", "featured": true, "verified": true },
       { "org": "Adler Central Europe", "name": "Neuroscience for Coaches", "featured": true, "verified": true },
@@ -230,7 +236,7 @@
       { "org": "University of Oxford", "name": "Social Anthropology", "featured": false, "verified": true },
       { "org": "University of Oxford", "name": "Social Entrepreneurship", "featured": false, "verified": true }
     ]
-  ,
+  },
   "recognition": [
     {
       "name": "LinkedIn Change Management Top Voice",
