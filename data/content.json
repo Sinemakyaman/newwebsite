@@ -181,21 +181,40 @@
     }
   ],
   "certificates": [
-    { "name": "MCMP™", "detail": "Master Certified Change Management Professional", "verified": true },
-    { "name": "CCMP®", "detail": "Certified Change Management Professional, Association of Change Management Professionals (ACMP)", "verified": true },
-    { "name": "Prosci® Certified Change Practitioner", "detail": "Prosci", "verified": true },
+    {
+      "name": "MCMP™",
+      "detail": "Master Certified Change Management Professional",
+      "badge": "/badges/mcmp.png",
+      "verifyUrl": "https://www.credly.com/badges/29d2d051-4dee-4866-872b-573b7a727aee",
+      "verified": true
+    },
+    {
+      "name": "CCMP®",
+      "detail": "Certified Change Management Professional, Association of Change Management Professionals (ACMP)",
+      "badge": "/badges/ccmp.png",
+      "verifyUrl": "https://www.credly.com/badges/39ec0d61-4aef-4da0-bb96-361442439d2c",
+      "verified": true
+    },
+    {
+      "name": "Prosci® Certified Change Practitioner",
+      "detail": "Prosci",
+      "badge": "/badges/prosci.png",
+      "verifyUrl": "https://www.credly.com/badges/a5b93aa6-0e49-4d73-a07a-0a6a3ba2934b",
+      "verified": true
+    },
+    {
+      "name": "ICF Member",
+      "detail": "International Coaching Federation — Professional Coaches",
+      "badge": "/badges/icf-member.png",
+      "verifyUrl": "https://www.credly.com/badges/85472861-6c1e-4d21-b8e0-e82232dd617e",
+      "verified": true
+    },
     { "name": "Product Owner — RPO", "detail": "Scrum Inc.", "verified": true },
     { "name": "Scrum Master — RSM", "detail": "Scrum Inc.", "verified": true },
     { "name": "TIFF Provider", "detail": "Temple Index of Functional Fluency uygulayıcılığı, Functional Fluency", "verified": true },
     { "name": "Profesyonel Koçluk", "detail": null, "verified": true },
     { "name": "Çevik Koçluk (Agile Coaching)", "detail": null, "verified": true }
   ],
-  "education": {
-    "academic": [
-      { "name": "Psikoloji yüksek lisansı", "meta": null, "verified": true },
-      { "name": "MBA", "meta": null, "verified": true },
-      { "name": "Dinamik Psikoterapi programı", "meta": "Devam eden eğitim", "verified": true }
-    ],
     "programs": [
       { "org": "Kanban University", "name": "Kanban System Design", "featured": true, "verified": true },
       { "org": "Adler Central Europe", "name": "Neuroscience for Coaches", "featured": true, "verified": true },
@@ -211,7 +230,7 @@
       { "org": "University of Oxford", "name": "Social Anthropology", "featured": false, "verified": true },
       { "org": "University of Oxford", "name": "Social Entrepreneurship", "featured": false, "verified": true }
     ]
-  },
+  ,
   "recognition": [
     {
       "name": "LinkedIn Change Management Top Voice",
