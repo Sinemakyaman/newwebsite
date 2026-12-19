@@ -118,23 +118,21 @@
     "positioning": "Kurumların stratejilerini hayata geçirmelerine ve değişimi günlük çalışma biçimlerine taşımalarına odaklanan strateji, dönüşüm ve değişim yönetimi profesyoneli",
     "question": "Bir stratejinin insanların günlük kararlarında ve davranışlarında karşılık bulmasını nasıl sağlarız?",
     "photo": {
-      "base": "assets/ceren-galeri-dikey-960",
-      "widths": [480, 760, 960],
-      "fallback": 960,
-      "width": 960,
-      "height": 1200,
-      "alt": "Ceren Eryılmaz"
-    },
-    "aboutPhoto": {
-      "base": "assets/ceren-galeri-genis-1000",
-      "widths": [640, 1000, 1400],
-      "fallback": 1000,
-      "width": 1000,
-      "height": 667,
-      "alt": "Ceren Eryılmaz"
-    },
-    "photoAlt": "Ceren Eryılmaz, açık mavi blazerla, gri stüdyo fonunda gülümsüyor",
-    "aboutPhotoAlt": "Ceren Eryılmaz, açık mavi blazerla, gri stüdyo fonunda gülümsüyor"
+  "base": "assets/ceren-galeri-dikey",
+  "widths": [480, 760, 960],
+  "fallback": 760,
+  "width": 960,
+  "height": 1200,
+  "alt": "Ceren Eryılmaz"
+},
+"aboutPhoto": {
+  "base": "assets/ceren-galeri-genis",
+  "widths": [640, 1000, 1400],
+  "fallback": 1000,
+  "width": 1000,
+  "height": 667,
+  "alt": "Ceren Eryılmaz"
+}
   },
   "highlights": [
     {

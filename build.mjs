@@ -143,7 +143,15 @@ const ICONS = {
 const li = c.links.linkedin.verified !== false && c.links.linkedin.url;
 const sub = c.links.substack.verified !== false && c.links.substack.url;
 const yt = c.links.youtube.verified !== false && c.links.youtube.url;
-const mail = c.links.email.verified !== false && c.links.email.value;
+
+const mail = c.links.email?.verified !== false
+  ? c.links.email?.value
+  : null;
+
+const mailComposeUrl = mail
+  ? `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(mail)}`
+  : null;
+
 const shortUrl = (u) => u.replace(/^https?:\/\/(www\.)?/, '');
 const ogOk = c.site.ogImage && existsSync(`public/${c.site.ogImage}`);
 const OG_W = 1200, OG_H = 630;
