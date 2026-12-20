@@ -347,3 +347,8 @@ h2.sm { font: 600 1.7rem/1.2 var(--serif); margin: 0 0 12px; }
 .contact-form textarea:focus { outline: none; border-color: var(--navy); }
 .contact-form textarea { min-height: 120px; resize: vertical; }
 .form-status { margin: 0; font: 600 .95rem var(--sans); color: var(--gold-ink); min-height: 1.4em; }
+
+.prose p {
+  white-space: pre-line;
+  margin: 0 0 1.25em;
+}
