@@ -20,6 +20,12 @@ export const post = defineType({
       title: 'URL Bağlantısı (Slug)',
       type: 'slug',
       options: {source: 'titleTr'},
+      
+      name: 'linkedinUrl',
+      title: 'LinkedIn URL',
+      type: 'url',
+      description: 'Yazının LinkedIn üzerindeki bağlantısı (örn. https://lnkd.in/p/d3b8r2EV)',
+
     }),
     defineField({
       name: 'publishedAt',

@@ -251,13 +251,13 @@
       "detail": "Değişim yönetimi alanındaki bilgi paylaşımlarıyla LinkedIn’de Top Voice tanınırlığı."
     },
     {
-      "name": "Favikon — Transformation Architects",
-      "date": "22 Temmuz 2026",
-      "link": null,
-      "linkLabel": "Listeyi gör",
-      "verified": true,
-      "detail": "Favikon’un “Transformation Architects” Top 200 listesinde 17. sıra."
-    },
+  "name": "Favikon — Transformation Architects",
+  "date": "22 Temmuz 2026",
+  "link": "https://www.linkedin.com/posts/ceren-eryilmaz_transformation-changemanagement-leadership-share-7485800624735920129-VfVO/",
+  "linkLabel": "LinkedIn gönderisini gör",
+  "verified": true,
+  "detail": "Favikon’un “Transformation Architects” Top 200 listesinde 17. sıra."
+},
     {
       "name": "ACMP Certified Member Stories",
       "date": "27 Ağustos 2026",
@@ -533,7 +533,13 @@
     },
     "recognition": [
       { "name": "LinkedIn Change Management Top Voice", "date": "2024", "detail": "Recognized as a LinkedIn Top Voice for sharing insights on change management." },
-      { "name": "Favikon — Transformation Architects", "date": "July 22, 2026", "detail": "Ranked #17 on Favikon's Transformation Architects Top 200 list." },
+     {
+  "name": "Favikon — Transformation Architects",
+  "date": "July 22, 2026",
+  "link": "https://www.linkedin.com/posts/ceren-eryilmaz_transformation-changemanagement-leadership-share-7485800624735920129-VfVO/",
+  "linkLabel": "View LinkedIn post",
+  "detail": "Ranked #17 on Favikon's Transformation Architects Top 200 list."
+},
       { "name": "ACMP Certified Member Stories", "date": "August 27, 2026", "detail": "Experience featured in ACMP's Certified Member Stories series." }
     ],
     "community": [
