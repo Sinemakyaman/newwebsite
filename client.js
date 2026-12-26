@@ -90,16 +90,27 @@ function initSite() {
         + (isEn ? 'Email: ' : 'E-posta: ') + email + '\n\n'
         + msg
       );
+
+      var isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent || '');
       var gmailUrl = 'https://mail.google.com/mail/?view=cm&fs=1'
         + '&to=' + encodeURIComponent(target)
         + '&su=' + subject
         + '&body=' + body;
+      var mailtoUrl = 'mailto:' + encodeURIComponent(target)
+        + '?subject=' + subject
+        + '&body=' + body;
 
-      statusEl.textContent = isEn
-        ? 'Opening Gmail compose in a new tab...'
-        : 'Gmail yeni mesaj penceresi yeni sekmede açılıyor...';
-
-      window.open(gmailUrl, '_blank', 'noopener');
+      if (isMobile) {
+        statusEl.textContent = isEn
+          ? 'Opening your mail app...'
+          : 'E-posta uygulaması açılıyor...';
+        window.location.href = mailtoUrl;
+      } else {
+        statusEl.textContent = isEn
+          ? 'Opening Gmail compose in a new tab...'
+          : 'Gmail yeni mesaj penceresi yeni sekmede açılıyor...';
+        window.open(gmailUrl, '_blank', 'noopener,noreferrer');
+      }
     });
   }
 }
