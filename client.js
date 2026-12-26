@@ -114,4 +114,18 @@ function initSite() {
     });
   }
 }
+// ---------- Footer üstü E-posta butonu (Mobil: uygulama, Masaüstü: Gmail web) ----------
+  var emailBtns = document.querySelectorAll('.js-email-btn');
+  if (emailBtns.length) {
+    var isMobileDevice = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent || '');
+    Array.prototype.forEach.call(emailBtns, function (el) {
+      el.addEventListener('click', function (e) {
+        if (!isMobileDevice) return; // Masaüstünde normal Gmail yeni sekme linki çalışsın
+        var target = el.getAttribute('data-email');
+        if (!target) return;
+        e.preventDefault();
+        window.location.href = 'mailto:' + encodeURIComponent(target);
+      });
+    });
+  }
 initSite();

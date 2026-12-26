@@ -210,7 +210,7 @@ function buildLang(lang) {
   const cta = () => `<section class="sec navy cta" aria-labelledby="cta-h"><div class="wrap cta-in"><div class="${rv()}">`
     + `<h2 id="cta-h">${esc(ui.contactHeading)}</h2></div><div class="cta-actions ${rv(1)}">`
     + `${li ? btn(li, 'LinkedIn', '', ' target="_blank" rel="noopener"') : ''}`
-    + `${mailComposeUrl ? btn(mailComposeUrl, lang === 'en' ? 'Email' : 'E-posta', 'ghost-light', ' target="_blank" rel="noopener"') : ''}</div></div></section>`;
+    + `${mailComposeUrl ? btn(mailComposeUrl, lang === 'en' ? 'Email' : 'E-posta', 'ghost-light', ' target="_blank" rel="noopener" data-email="${esc(mail)}"`)') : ''}</div></div></section>`;
 
   const facts = (d.highlights || []).length
     ? `<div class="wrap band"><ul class="facts">${d.highlights.map((h) => `<li><strong>${esc(h.text)}</strong>${h.detail ? `<span>${esc(h.detail)}</span>` : ''}</li>`).join('')}</ul></div>` : '';
