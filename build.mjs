@@ -143,15 +143,7 @@ const ICONS = {
 const li = c.links.linkedin.verified !== false && c.links.linkedin.url;
 const sub = c.links.substack.verified !== false && c.links.substack.url;
 const yt = c.links.youtube.verified !== false && c.links.youtube.url;
-
-const mail = c.links.email?.verified !== false
-  ? c.links.email?.value
-  : null;
-
-const mailComposeUrl = mail
-  ? `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(mail)}`
-  : null;
-
+const mail = c.links.email.verified !== false && c.links.email.value;
 const shortUrl = (u) => u.replace(/^https?:\/\/(www\.)?/, '');
 const ogOk = c.site.ogImage && existsSync(`public/${c.site.ogImage}`);
 const OG_W = 1200, OG_H = 630;
@@ -208,9 +200,8 @@ function buildLang(lang) {
     + `<div class="exp-what"><h3>${esc(e.role)}</h3>${p(e.summary)}</div></li>`).join('')}</ol>`;
 
   const cta = () => `<section class="sec navy cta" aria-labelledby="cta-h"><div class="wrap cta-in"><div class="${rv()}">`
-    + `<h2 id="cta-h">${esc(ui.contactHeading)}</h2></div><div class="cta-actions ${rv(1)}">`
-    + `${li ? btn(li, 'LinkedIn', '', ' target="_blank" rel="noopener"') : ''}`
-    + `${mail ? btn(`mailto:${mail}`, lang === 'en' ? 'Email' : 'E-posta', 'ghost-light') : ''}</div></div></section>`;
+    + `<h2 id="cta-h">${esc(ui.contactHeading)}</h2></div><div class="cta-actions ${rv(1)}">${linkedinBtn()}`
+    + `${mail ? btn(`mailto:${mail}`, mail, 'ghost-light') : btn(PAGES.contact.path, ui.contactTitle, 'ghost-light')}</div></div></section>`;
 
   const facts = (d.highlights || []).length
     ? `<div class="wrap band"><ul class="facts">${d.highlights.map((h) => `<li><strong>${esc(h.text)}</strong>${h.detail ? `<span>${esc(h.detail)}</span>` : ''}</li>`).join('')}</ul></div>` : '';
@@ -222,11 +213,17 @@ function buildLang(lang) {
         <h1 id="hero-h"><span class="sr-only">${esc(id.name)}: </span>${q}</h1>
         <div class="hero-by"><span class="gold-rule" aria-hidden="true"></span><p class="hero-name">${esc(id.name)}</p><p class="hero-role">${esc(id.title)}${id.org ? `, ${esc(id.org)}` : ''}</p></div>
         ${p(id.positioning, 'hero-intro')}
-        <div class="hero-cta">${linkedinBtn()}</div>
+        <div class="hero-cta">${linkedinBtn()}${btn(PAGES.about.path, ui.heroSecondary, 'ghost-light')}</div>
       </div>
-      ${id.photo ? `<figure class="hero-photo photo">${pic(id.photo, '(min-width: 961px) 560px, 100vw', { eager: true })}</figure>` : ''}
+      ${id.photo ? `<figure class="hero-photo photo">${pic(id.photo, '(min-width: 961px) 440px, 100vw', { eager: true })}</figure>` : ''}
     </div></section>`;
 
+    const about = d.bio.length ? `<section id="ozet" class="sec cream about-sec" aria-labelledby="ozet-h"><div class="wrap about-grid">
+      ${id.aboutPhoto ? `<figure class="about-photo photo ${rv()}">${pic(id.aboutPhoto, '(min-width: 961px) 420px, 90vw')}</figure>` : ''}
+      <div class="about-text ${rv(1)}"><h2 id="ozet-h">${esc(ui.aboutTitle)}</h2><span class="gold-rule" aria-hidden="true"></span>
+        ${p(d.bio[0], 'lead')}${d.bio[2] ? p(d.bio[2]) : ''}${textLink(PAGES.about.path, ui.aboutMore)}</div></div></section>` : '';
+
+    const exp = section({ id: 'deneyim-ozet', tone: 'white', title: ui.selectedExperience, body: expRows(d.experience) + `<p class="sec-more ${rv()}">${textLink(PAGES.experience.path, ui.allExperience)}</p>` });
     const exper = d.expertise.length ? section({ id: 'uzmanlik', tone: 'navy', title: ui.expertiseTitle,
       body: `<ul class="exp-grid">${d.expertise.map((x, i) => `<li class="${rv(i)}"><h3>${esc(x.title)}</h3>${p(x.text)}</li>`).join('')}</ul>` }) : '';
 
@@ -237,7 +234,10 @@ function buildLang(lang) {
     const mediaSec = d.media.length ? section({ id: 'yayinlar-ozet', tone: 'white', title: ui.featuredMedia,
       body: `<ul class="tiles">${d.media.map(mediaTile('h3')).join('')}</ul><p class="sec-more ${rv()}">${textLink(PAGES.media.path, ui.allMedia)}</p>` }) : '';
 
-    return hero + facts + exper + talkSec + mediaSec + cta() + (tb.has ? talksData() : '');
+    const gal = d.gallery.length ? section({ id: 'fotograflar', tone: 'cream', title: ui.galleryTitle,
+      body: `<div class="gallery">${d.gallery.map((g, i) => `<figure class="photo g-${g.kind} ${rv(i)}">${pic(g, g.kind === 'wide' ? '(min-width: 961px) 700px, 92vw' : '(min-width: 961px) 440px, 92vw')}</figure>`).join('')}</div>` }) : '';
+
+    return hero + facts + about + exp + exper + talkSec + mediaSec + gal + cta() + (tb.has ? talksData() : '');
   }
 
   const pageHead = (pg) => `<section class="page-head navy"><div class="wrap">
@@ -248,8 +248,7 @@ function buildLang(lang) {
     const bio = d.bio.length
       ? `<section class="sec cream" aria-label="${esc(PAGES.about.h1)}"><div class="wrap about-full">
         ${id.aboutPhoto ? `<figure class="about-photo photo sticky ${rv()}">${pic(id.aboutPhoto, '(min-width: 961px) 420px, 90vw', { eager: true })}</figure>` : ''}
-        <div class="prose ${rv(1)}">
-          ${d.bio.map((x, i) => p(x, i === 0 ? 'lead' : undefined)).join('')}
+        <div class="prose ${rv(1)}">${d.bio.map((x, i) => p(x, i === 0 ? 'lead' : '')).join('')}
           <p class="prose-links">${textLink(PAGES.experience.path, ui.allExperience)}${textLink(PAGES.talks.path, ui.allTalks)}${textLink(PAGES.media.path, ui.allMedia)}${li ? ext(li, ui.linkedinLabel) : ''}</p></div></div></section>` : '';
 
     const certItem = (x) => {
@@ -263,6 +262,7 @@ function buildLang(lang) {
 
     const certSec = section({ id: 'sertifikalar', tone: 'white', title: ui.certsTitle,
       body: `<ul class="entries cols">${d.certificates.map(certItem).join('')}</ul>` });
+      
 
     const eduBody = (d.education.academic.length ? group(ui.academicLabel) + list(d.education.academic.map((x) => entry({ t: x.name, m: x.meta, tag: 'h4' }))) : '')
       + (d.education.programs.length ? group(ui.programsLabel) + list(d.education.programs.map((x) => entry({ t: x.name, s: x.org, tag: 'h4' })), 'cols') : '');
@@ -296,33 +296,11 @@ function buildLang(lang) {
     const rows = [
       li && { name: ui.linkedinLabel, url: li },
       sub && { name: ui.substackLabel + ': From Strategy to Adoption', url: sub },
-      mail && { name: ui.emailLabel + ': ' + mail, url: `mailto:${mail}` },
+      yt && { name: ui.youtubeLabel + ': Change Management in 20 Mins', url: yt },
     ].filter(Boolean);
-
-    const isEn = lang === 'en';
-    const formHtml = `
-      <form class="contact-form" id="contact-form" data-email="${esc(mail || 'cereneryilmaz34@gmail.com')}">
-        <div>
-          <label for="cf-name">${isEn ? 'Full Name' : 'Ad Soyad'}</label>
-          <input type="text" id="cf-name" name="name" required placeholder="${isEn ? 'Your name' : 'Adınız ve soyadınız'}">
-        </div>
-        <div>
-          <label for="cf-email">${isEn ? 'Email' : 'E-posta'}</label>
-          <input type="email" id="cf-email" name="email" required placeholder="${isEn ? 'you@example.com' : 'ornek@eposta.com'}">
-        </div>
-        <div>
-          <label for="cf-message">${isEn ? 'Message' : 'Mesaj'}</label>
-          <textarea id="cf-message" name="message" required placeholder="${isEn ? 'How can we collaborate?' : 'Mesajınızı buraya yazabilirsiniz...'}"></textarea>
-        </div>
-        <div>
-          <button type="submit" class="btn">${isEn ? 'Send message' : 'Mesaj gönder'}</button>
-        </div>
-        <p class="form-status" id="form-status" aria-live="polite"></p>
-      </form>`;
-
     return pageHead(PAGES.contact) + `<section class="sec cream" aria-label="${esc(PAGES.contact.h1)}"><div class="wrap contact-grid">
-      <div class="${rv()}"><p class="lead">${esc(ui.contactHeading)}</p>${formHtml}</div>
-      <div class="${rv(1)}"><h2 class="sm">${esc(ui.elsewhere)}</h2>${list(rows.map((r) => entry({ t: r.name, tag: 'h3', b: ext(r.url, r.url.startsWith('mailto:') ? mail : shortUrl(r.url), r.name) })))}</div></div></section>`;
+      <div class="${rv()}"><p class="lead">${esc(ui.contactHeading)}</p><div class="cta-actions on-light">${linkedinBtn()}${mail ? btn(`mailto:${mail}`, mail, 'ghost-dark') : ''}</div></div>
+      <div class="${rv(1)}"><h2 class="sm">${esc(ui.elsewhere)}</h2>${list(rows.map((r) => entry({ t: r.name, tag: 'h3', b: ext(r.url, shortUrl(r.url), r.name) })))}</div></div></section>`;
   }
 
   const postTitle = (post) => (lang === 'en' ? (post.titleEn || post.titleTr) : (post.titleTr || post.titleEn)) || (lang === 'en' ? 'Untitled' : 'Başlıksız Yazı');
@@ -330,7 +308,7 @@ function buildLang(lang) {
   const postBodyBlocks = (post) => (lang === 'en' ? (post.bodyEn?.length ? post.bodyEn : post.bodyTr) : (post.bodyTr?.length ? post.bodyTr : post.bodyEn));
   const postUrl = (slug) => `${PAGES.posts.path}${slug}/`;
 
-  const postLinkedIn = (post) => {
+ const postLinkedIn = (post) => {
     const u = post.linkedinUrl && /^https?:\/\//i.test(post.linkedinUrl.trim()) ? post.linkedinUrl.trim() : '';
     return u;
   };
@@ -361,6 +339,8 @@ function buildLang(lang) {
     const title = postTitle(post);
     const bodyHtml = blocksToHtml(postBodyBlocks(post), esc);
     const dateStr = post.publishedAt ? post.publishedAt.slice(0, 10) : '';
+    const liUrl = postLinkedIn(post);
+    const liLink = liUrl ? ext(liUrl, lang === 'en' ? 'Open on LinkedIn' : 'LinkedIn’de aç', title) : '';
     const backLabel = ui.backToArticles || (lang === 'en' ? '← Back to all articles' : '← Tüm yazılara dön');
     const cover = post.coverUrl ? `<figure class="photo"><img src="${esc(post.coverUrl)}" alt="${esc(title)}" loading="eager"></figure>` : '';
 
