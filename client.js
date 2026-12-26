@@ -64,5 +64,41 @@ function initSite() {
     }, { rootMargin: '0px 0px -6% 0px', threshold: 0.06 });
     els.forEach(function (el) { io.observe(el); });
   }
+  // ---------- İletişim formu ----------
+  var form = document.getElementById('contact-form');
+  var statusEl = document.getElementById('form-status');
+  if (form && statusEl) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var nameInput = document.getElementById('cf-name');
+      var emailInput = document.getElementById('cf-email');
+      var msgInput = document.getElementById('cf-message');
+      var name = nameInput ? nameInput.value.trim() : '';
+      var email = emailInput ? emailInput.value.trim() : '';
+      var msg = msgInput ? msgInput.value.trim() : '';
+      var target = form.getAttribute('data-email') || 'cereneryilmaz34@gmail.com';
+      var isEn = (document.documentElement.lang || 'tr').toLowerCase().indexOf('en') === 0;
+
+      if (!name || !email || !msg) {
+        statusEl.textContent = isEn
+          ? 'Please fill in all fields before sending.'
+          : 'Lütfen göndermeden önce tüm alanları doldurun.';
+        return;
+      }
+
+      var subject = encodeURIComponent((isEn ? 'Website inquiry from ' : 'Web sitesi mesajı: ') + name);
+      var body = encodeURIComponent(
+        (isEn ? 'Name: ' : 'Ad Soyad: ') + name + '\n'
+        + (isEn ? 'Email: ' : 'E-posta: ') + email + '\n\n'
+        + msg
+      );
+
+      statusEl.textContent = isEn
+        ? 'Opening your email client to ' + target + '...'
+        : target + ' adresine e-posta istemciniz açılıyor...';
+
+      window.location.href = 'mailto:' + target + '?subject=' + subject + '&body=' + body;
+    });
+  }
 }
 initSite();
