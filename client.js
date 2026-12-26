@@ -52,19 +52,17 @@ function initSite() {
   }
 
   // ---------- Kaydırınca görünme animasyonu ----------
-  // İçerik yalnızca bu betik çalışıp gözlemci kurulduktan sonra gizlenir (betik yüklenmezse hiçbir şey saklanmaz).
-  // Hareket azaltma tercihinde animasyon hiç kurulmaz, her şey baştan görünür.
   var els = Array.prototype.slice.call(document.querySelectorAll('.reveal:not(.in)'));
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (els.length && !reduce && 'IntersectionObserver' in window) {
     html.classList.add('reveal-ready');
     var io = new IntersectionObserver(function (entries) {
-      // Görünüme giren ya da zaten kaydırılıp geçilmiş (yukarıda kalmış) öğeler gösterilir
       entries.forEach(function (e) { if (e.isIntersecting || e.boundingClientRect.top < 0) { e.target.classList.add('in'); io.unobserve(e.target); } });
     }, { rootMargin: '0px 0px -6% 0px', threshold: 0.06 });
     els.forEach(function (el) { io.observe(el); });
   }
-  // ---------- İletişim formu ----------
+
+  // ---------- İletişim formu (Doğrudan Gmail yeni mesaj sekmesi) ----------
   var form = document.getElementById('contact-form');
   var statusEl = document.getElementById('form-status');
   if (form && statusEl) {
@@ -92,12 +90,16 @@ function initSite() {
         + (isEn ? 'Email: ' : 'E-posta: ') + email + '\n\n'
         + msg
       );
+      var gmailUrl = 'https://mail.google.com/mail/?view=cm&fs=1'
+        + '&to=' + encodeURIComponent(target)
+        + '&su=' + subject
+        + '&body=' + body;
 
       statusEl.textContent = isEn
-        ? 'Opening your email client to ' + target + '...'
-        : target + ' adresine e-posta istemciniz açılıyor...';
+        ? 'Opening Gmail compose in a new tab...'
+        : 'Gmail yeni mesaj penceresi yeni sekmede açılıyor...';
 
-      window.location.href = 'mailto:' + target + '?subject=' + subject + '&body=' + body;
+      window.open(gmailUrl, '_blank', 'noopener');
     });
   }
 }

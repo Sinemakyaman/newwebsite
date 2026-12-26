@@ -210,7 +210,7 @@ function buildLang(lang) {
   const cta = () => `<section class="sec navy cta" aria-labelledby="cta-h"><div class="wrap cta-in"><div class="${rv()}">`
     + `<h2 id="cta-h">${esc(ui.contactHeading)}</h2></div><div class="cta-actions ${rv(1)}">`
     + `${li ? btn(li, 'LinkedIn', '', ' target="_blank" rel="noopener"') : ''}`
-    + `${mail ? btn(`mailto:${mail}`, lang === 'en' ? 'Email' : 'E-posta', 'ghost-light') : ''}</div></div></section>`;
+    + `${mailComposeUrl ? btn(mailComposeUrl, lang === 'en' ? 'Email' : 'E-posta', 'ghost-light', ' target="_blank" rel="noopener"') : ''}</div></div></section>`;
 
   const facts = (d.highlights || []).length
     ? `<div class="wrap band"><ul class="facts">${d.highlights.map((h) => `<li><strong>${esc(h.text)}</strong>${h.detail ? `<span>${esc(h.detail)}</span>` : ''}</li>`).join('')}</ul></div>` : '';
@@ -296,7 +296,6 @@ function buildLang(lang) {
     const rows = [
       li && { name: ui.linkedinLabel, url: li },
       sub && { name: ui.substackLabel + ': From Strategy to Adoption', url: sub },
-      mail && { name: ui.emailLabel + ': ' + mail, url: `mailto:${mail}` },
     ].filter(Boolean);
 
     const isEn = lang === 'en';
@@ -322,7 +321,7 @@ function buildLang(lang) {
 
     return pageHead(PAGES.contact) + `<section class="sec cream" aria-label="${esc(PAGES.contact.h1)}"><div class="wrap contact-grid">
       <div class="${rv()}"><p class="lead">${esc(ui.contactHeading)}</p>${formHtml}</div>
-      <div class="${rv(1)}"><h2 class="sm">${esc(ui.elsewhere)}</h2>${list(rows.map((r) => entry({ t: r.name, tag: 'h3', b: ext(r.url, r.url.startsWith('mailto:') ? mail : shortUrl(r.url), r.name) })))}</div></div></section>`;
+      <div class="${rv(1)}"><h2 class="sm">${esc(ui.elsewhere)}</h2>${list(rows.map((r) => entry({ t: r.name, tag: 'h3', b: ext(r.url, shortUrl(r.url), r.name) })))}</div></div></section>`;
   }
 
   const postTitle = (post) => (lang === 'en' ? (post.titleEn || post.titleTr) : (post.titleTr || post.titleEn)) || (lang === 'en' ? 'Untitled' : 'Başlıksız Yazı');
@@ -419,7 +418,7 @@ ${url ? `<meta property="og:url" content="${esc(url)}">\n` : ''}${big ? `<meta p
     <div><p class="foot-brand">${esc(id.name)}</p><p class="foot-role">${esc(id.title)}${id.org ? `, ${esc(id.org)}` : ''}</p></div>
     <nav aria-label="${esc(ui.exploreTitle)}"><h2 class="foot-h">${esc(ui.exploreTitle)}</h2><ul>${NAV_KEYS.map((k) => `<li><a href="${PAGES[k].path}">${esc(PAGES[k].nav)}</a></li>`).join('')}</ul></nav>
     <div><h2 class="foot-h">${esc(ui.elsewhere)}</h2><ul>
-      ${li ? `<li><a href="${esc(li)}" target="_blank" rel="noopener">${esc(ui.linkedinLabel)}</a></li>` : ''}${sub ? `<li><a href="${esc(sub)}" target="_blank" rel="noopener">${esc(ui.substackLabel)}</a></li>` : ''}${yt ? `<li><a href="${esc(yt)}" target="_blank" rel="noopener">${esc(ui.youtubeLabel)}</a></li>` : ''}${mail ? `<li><a href="mailto:${esc(mail)}">${esc(mail)}</a></li>` : ''}<li><a href="${esc(targetSwitchUrl)}">${esc(d.switchLabel)}</a></li></ul></div>
+      ${li ? `<li><a href="${esc(li)}" target="_blank" rel="noopener">${esc(ui.linkedinLabel)}</a></li>` : ''}${sub ? `<li><a href="${esc(sub)}" target="_blank" rel="noopener">${esc(ui.substackLabel)}</a></li>` : ''}${yt ? `<li><a href="${esc(yt)}" target="_blank" rel="noopener">${esc(ui.youtubeLabel)}</a></li>` : ''}<li><a href="${esc(targetSwitchUrl)}">${esc(d.switchLabel)}</a></li></ul></div>
     <p class="foot-copy">${esc(site.footer)}</p></div></footer>`;
 
   const layoutWithMeta = (title, desc, targetSwitchUrl, body, key = 'posts') => `<!doctype html>
