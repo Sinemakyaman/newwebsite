@@ -62,7 +62,7 @@ function initSite() {
     els.forEach(function (el) { io.observe(el); });
   }
 
-  // ---------- İletişim formu (Doğrudan Gmail yeni mesaj sekmesi) ----------
+  // ---------- İletişim formu (Mobil: uygulama, Masaüstü: Gmail web) ----------
   var form = document.getElementById('contact-form');
   var statusEl = document.getElementById('form-status');
   if (form && statusEl) {
@@ -96,7 +96,7 @@ function initSite() {
         + '&to=' + encodeURIComponent(target)
         + '&su=' + subject
         + '&body=' + body;
-      var mailtoUrl = 'mailto:' + encodeURIComponent(target)
+      var mailtoUrl = 'mailto:' + target
         + '?subject=' + subject
         + '&body=' + body;
 
@@ -113,19 +113,20 @@ function initSite() {
       }
     });
   }
-}
-// ---------- Footer üstü E-posta butonu (Mobil: uygulama, Masaüstü: Gmail web) ----------
+
+  // ---------- Footer üstü E-posta butonu (Mobil: uygulama, Masaüstü: Gmail web) ----------
   var emailBtns = document.querySelectorAll('.js-email-btn');
   if (emailBtns.length) {
     var isMobileDevice = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent || '');
     Array.prototype.forEach.call(emailBtns, function (el) {
       el.addEventListener('click', function (e) {
-        if (!isMobileDevice) return; // Masaüstünde normal Gmail yeni sekme linki çalışsın
+        if (!isMobileDevice) return;
         var target = el.getAttribute('data-email');
         if (!target) return;
         e.preventDefault();
-        window.location.href = 'mailto:' + encodeURIComponent(target);
+        window.location.href = 'mailto:' + target;
       });
     });
   }
+}
 initSite();
