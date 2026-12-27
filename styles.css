@@ -271,6 +271,8 @@ h2.sm { font: 600 1.7rem/1.2 var(--serif); margin: 0 0 12px; }
   .bar-actions { margin-left: auto; }
   .site-nav { order: 3; flex-wrap: wrap; gap: 0 22px; width: 100%; margin-left: 0; padding-bottom: 10px; }
   .js .menu-btn { display: inline-flex; }
+  .js .menu-btn .menu-label { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+  .js .menu-btn { padding: 0 12px; }
   .js .bar { flex-wrap: nowrap; padding-top: 0; padding-bottom: 0; }
   .js .site-nav { display: none; position: absolute; left: 0; right: 0; top: 100%; flex-direction: column; flex-wrap: nowrap; gap: 0; width: auto; order: 0;
     background: var(--navy-2); border-top: 1px solid rgba(197, 164, 109, .3); padding: 6px clamp(20px, 5vw, 48px) 20px; max-height: calc(100dvh - var(--header-h)); overflow-y: auto; }
