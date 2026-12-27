@@ -115,7 +115,7 @@
     "name": "Ceren Eryılmaz",
     "title": "Değişim Yönetimi Lideri",
     "org": "Ford Otosan",
-    "positioning": "Kurumların stratejilerini hayata geçirmelerine ve değişimi günlük çalışma biçimlerine taşımalarına odaklanan strateji, dönüşüm ve değişim yönetimi profesyoneli",
+    "positioning": "Kurumların stratejilerini hayata geçirmelerine ve değişimi günlük çalışma biçimlerine taşımalarına odaklanan strateji, dönüşüm ve değişim yönetimi profesyoneli.",
     "question": "Bir stratejinin insanların günlük kararlarında ve davranışlarında karşılık bulmasını nasıl sağlarız?",
     "photo": {
   "base": "assets/ceren-galeri-dikey",
@@ -275,7 +275,7 @@
     { "name": "ACMP Gönüllüsü", "detail": "ACMP topluluğuna gönüllü katkı", "date": "Eylül 2026", "verified": true }
   ],
   "talks": [
-    { "event": "Eduplus 23. Yıl / 200. Zirve — HR Summit", "title": "Teknoloji ve Dijitalleşmenin İnsan Kaynaklarına Etkisi", "role": "Konuşmacı (panel)", "start": "2026-11-03", "end": null, "time": "16.10–17.10", "link": null, "verified": true, "image": null },
+    { "event": "Eduplus 23. Yıl / 200. Zirve — HR Summit", "title": "Teknoloji ve Dijitalleşmenin İnsan Kaynaklarına Etkisi", "role": "Konuşmacı (panel)", "start": "2026-11-03", "end": null,"link": null, "verified": true, "image": null },
     { "event": "Tesislerde Proses Emniyeti Sempozyumu", "title": null, "role": "Konuşmacı / panelist", "start": "2026-05-07", "end": "2026-05-08", "time": null, "link": null, "verified": true, "image": null },
     { "event": "Eduplus HR Summit", "title": null, "role": "Moderatör", "start": "2026-05-05", "end": "2026-05-08", "time": null, "link": null, "verified": true, "image": null },
     { "event": "Eduplus HR Network Summit", "title": "Başarı için Ekip Yönetimi ve Organizasyonel Performans", "role": "Forum moderatörü", "start": "2025-06-25", "end": null, "time": null, "link": null, "verified": true, "image": null },
